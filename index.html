@@ -677,13 +677,13 @@
 <body>
 
   <div class="promo-strip">
-    ✨ 10% DTO con el código: <strong>AROMA10</strong> | 15% DTO llevando 3 o más perfumes • Plaza Venezuela (8 AM – 8 PM) ✨
+    ✨ 10% DTO con el código: <strong>AROMA10</strong> | 10% DTO llevando 3 o más perfumes • Plaza Venezuela (8 AM – 8 PM) ✨
   </div>
 
   <header>
     <div class="nav-container">
       <a href="#" class="brand">
-       <img src="LOGO.jpg" alt="Portada DANI SHOP" />
+        <img src="LOGO.jpg" alt="Logo DANI SHOP" />
         <span>DANI SHOP</span>
       </a>
       <ul class="nav-links">
@@ -721,7 +721,7 @@
 
       <div class="filter-bar">
         <div class="category-tabs" id="categoryTabs">
-          <button class="tab-btn active" data-filter="todos">Todos (12)</button>
+          <button class="tab-btn active" data-filter="todos">Todos (10)</button>
           <button class="tab-btn" data-filter="Dama">Dama</button>
           <button class="tab-btn" data-filter="Caballero">Caballero</button>
           <button class="tab-btn" data-filter="Unisex">Unisex</button>
@@ -746,8 +746,8 @@
         </article>
         <article class="promo-card">
           <h3>Pack 3+ Fragancias</h3>
-          <p>Lleva <strong>3 o más perfumes</strong> y obtén automáticamente un <strong>15% de descuento</strong>.</p>
-          <span class="promo-code">15% AUTOMÁTICO</span>
+          <p>Lleva <strong>3 o más perfumes</strong> y obtén automáticamente un <strong>10% de descuento</strong>.</p>
+          <span class="promo-code">10% AUTOMÁTICO</span>
         </article>
         <article class="promo-card">
           <h3>Atención Directa</h3>
@@ -833,10 +833,9 @@
   </footer>
 
   <script>
-   const WHATSAPP_NUMBER = "584166197232";
+    const WHATSAPP_NUMBER = "584166197232";
 
-    // CATÁLOGO COMPLETO DE 12 PERFUMES ($50.00 c/u)
-   const perfumes = [
+    const perfumes = [
       {
         id: 1,
         nombre: "Jasper Rouge EDP 100ml",
@@ -851,7 +850,7 @@
         imagen: "jasper-rouge.jpeg"
       },
       {
-        id: 3,
+        id: 2,
         nombre: "Artisan Ethnique EDP 100ml",
         marca: "Lattafa Pride",
         categoria: "Unisex",
@@ -864,7 +863,7 @@
         imagen: "artisan-ethnique.jpeg"
       },
       {
-        id: 4,
+        id: 3,
         nombre: "Ramz Lattafa Eau de Parfum",
         marca: "Lattafa",
         categoria: "Unisex",
@@ -877,7 +876,7 @@
         imagen: "ramz-lattafa.jpg.jpeg"
       },
       {
-        id: 6,
+        id: 4,
         nombre: "Yara Pink EDP 100ml",
         marca: "Lattafa",
         categoria: "Dama",
@@ -890,7 +889,7 @@
         imagen: "yara-pink.jpg.jpeg"
       },
       {
-        id: 7,
+        id: 5,
         nombre: "Velvet Rose",
         marca: "Lattafa",
         categoria: "Dama",
@@ -903,7 +902,7 @@
         imagen: "velvet-rose.jpg.jpeg"
       },
       {
-        id: 8,
+        id: 6,
         nombre: "La Charmante Éclatant EDP",
         marca: "Maison Alhambra",
         categoria: "Dama",
@@ -916,7 +915,7 @@
         imagen: "la-charmante-eclatant.jpeg"
       },
       {
-        id: 9,
+        id: 7,
         nombre: "Le Parfait Pour Homme EDP 100ml",
         marca: "Armaf",
         categoria: "Caballero",
@@ -929,7 +928,7 @@
         imagen: "le-parfait-pour-homme.jpeg"
       },
       {
-        id: 10,
+        id: 8,
         nombre: "Bade'e Al Oud (Oud for Glory) EDP 100ml",
         marca: "Lattafa",
         categoria: "Unisex",
@@ -942,7 +941,7 @@
         imagen: "oud for glory.jpeg"
       },
       {
-        id: 11,
+        id: 9,
         nombre: "Bourbon EDP 100ml",
         marca: "DANI SHOP Selection",
         categoria: "Caballero",
@@ -955,7 +954,7 @@
         imagen: "bourbon.jpg"
       },
       {
-        id: 12,
+        id: 10,
         nombre: "Khamrah Dukhan EDP 100ml",
         marca: "Lattafa",
         categoria: "Unisex",
@@ -1105,8 +1104,8 @@
       let motivoDescuento = "";
 
       if (totalUnidades >= 3) {
-        porcentajeDescuento = 0.15;
-        motivoDescuento = "15% Pack 3+ perfumes";
+        porcentajeDescuento = 0.10;
+        motivoDescuento = "10% Pack 3+ perfumes";
       } else if (cuponActivo === "AROMA10") {
         porcentajeDescuento = 0.10;
         motivoDescuento = "10% Cupón AROMA10";
