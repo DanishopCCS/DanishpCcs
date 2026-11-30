@@ -677,7 +677,7 @@
 <body>
 
   <div class="promo-strip">
-    ✨ 5% DTO en compras individuales (1–2 perfumes) | 10% DTO llevando 3 o más perfumes • Plaza Venezuela (8 AM – 8 PM) ✨
+    ✨ 5% DTO llevando 3 o más perfumes • Plaza Venezuela (8 AM – 8 PM) ✨
   </div>
 
   <header>
@@ -721,7 +721,7 @@
 
       <div class="filter-bar">
         <div class="category-tabs" id="categoryTabs">
-          <button class="tab-btn active" data-filter="todos">Todos (10)</button>
+          <button class="tab-btn active" data-filter="todos">Todos (11)</button>
           <button class="tab-btn" data-filter="Dama">Dama</button>
           <button class="tab-btn" data-filter="Caballero">Caballero</button>
           <button class="tab-btn" data-filter="Unisex">Unisex</button>
@@ -736,18 +736,13 @@
     <section id="descuentos">
       <div class="section-header">
         <h2>Promociones y Descuentos</h2>
-        <p>Descuento automático en compras individuales y mayor ahorro llevando 3 o más fragancias</p>
+        <p>Obtén un 5% de descuento automático al llevar 3 o más fragancias</p>
       </div>
       <div class="promos-grid">
         <article class="promo-card">
-          <h3>Compra Individual</h3>
-          <p>Lleva <strong>1 o 2 perfumes</strong> y obtén automáticamente un <strong>5% de descuento</strong> en tu pedido.</p>
-          <span class="promo-code">5% AUTOMÁTICO</span>
-        </article>
-        <article class="promo-card">
           <h3>Pack 3+ Fragancias</h3>
-          <p>Lleva <strong>3 o más perfumes</strong> y obtén automáticamente un <strong>10% de descuento</strong>.</p>
-          <span class="promo-code">10% AUTOMÁTICO</span>
+          <p>Lleva <strong>3 o más perfumes</strong> y obtén automáticamente un <strong>5% de descuento</strong> en tu pedido.</p>
+          <span class="promo-code">5% AUTOMÁTICO</span>
         </article>
         <article class="promo-card">
           <h3>Atención Directa</h3>
@@ -965,9 +960,9 @@
         perfilOlfativo: "Oriental especiado ahumado con notas cálidas, dulces y amaderadas.",
         tendenciaUso: "Noches, eventos especiales, citas y climas frescos o de noche.",
         imagen: "DUKHAM"
-        },
-        {
-        id: 11
+      },
+      {
+        id: 11,
         nombre: "Stallion 53 EDP 100ml",
         marca: "Emper",
         categoria: "Unisex",
@@ -977,7 +972,7 @@
         descripcion: "Fragancia elegante, intensa y envolvente con carácter amaderado y especiado inspirado en la perfumería nicho.",
         perfilOlfativo: "Amaderado aromático especiado con sándalo, cardamomo, cuero suave y notas cálidas.",
         tendenciaUso: "Tardes, noches, citas, reuniones y ocasiones especiales.",
-        imagen: "stallion53"
+        imagen: "stallion-53"
       }
     ];
 
@@ -1117,11 +1112,8 @@
       let motivoDescuento = "";
 
       if (totalUnidades >= 3) {
-        porcentajeDescuento = 0.10;
-        motivoDescuento = "10% Pack 3+ perfumes";
-      } else if (totalUnidades >= 1) {
         porcentajeDescuento = 0.05;
-        motivoDescuento = "5% Compra individual";
+        motivoDescuento = "5% Pack 3+ perfumes";
       }
 
       const descuento = subtotal * porcentajeDescuento;
@@ -1139,10 +1131,10 @@
       const msg = document.getElementById("couponMsg");
       if (code === "AROMA10") {
         cuponActivo = "AROMA10";
-        msg.textContent = "✓ Cupón AROMA10 registrado. Recuerda: 5% en compras individuales (1–2) y 10% en 3+ perfumes.";
+        msg.textContent = "✓ Cupón AROMA10 registrado. Recuerda: el descuento del 5% aplica llevando 3 o más perfumes.";
       } else {
         cuponActivo = null;
-        msg.textContent = "Cupón no válido. Prueba con AROMA10.";
+        msg.textContent = "El descuento activo es del 5% llevando 3 o más perfumes.";
       }
       actualizarCarritoUI();
     });
