@@ -495,4 +495,758 @@
     .contact-item h3 {
       color: var(--accent);
       font-size: 1.05rem;
-      margin
+      margin-bottom: 0.3rem;
+    }
+
+    .contact-item p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .map-placeholder {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      min-height: 240px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    /* Carrito Lateral */
+    .cart-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.75);
+      display: none;
+      justify-content: flex-end;
+      z-index: 200;
+    }
+
+    .cart-overlay.open {
+      display: flex;
+    }
+
+    .cart-drawer {
+      background: var(--bg-card);
+      width: 100%;
+      max-width: 420px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      border-left: 1px solid var(--border);
+      padding: 1.5rem;
+    }
+
+    .cart-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .close-cart {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.6rem;
+      cursor: pointer;
+    }
+
+    .cart-items {
+      flex-grow: 1;
+      overflow-y: auto;
+      padding: 1rem 0;
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.8rem;
+      padding: 0.8rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cart-item-info h4 {
+      font-size: 0.95rem;
+    }
+
+    .cart-item-info span {
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .qty-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .qty-btn {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .reserve-note {
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      color: #f5e29c;
+      font-size: 0.8rem;
+      padding: 0.6rem 0.75rem;
+      border-radius: 8px;
+      margin: 0.6rem 0;
+    }
+
+    .cart-summary {
+      border-top: 1px solid var(--border);
+      padding-top: 1rem;
+    }
+
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.4rem;
+      font-size: 0.95rem;
+    }
+
+    .summary-deposit {
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    .summary-total {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin-top: 0.5rem;
+    }
+
+    .whatsapp-checkout {
+      width: 100%;
+      margin-top: 1rem;
+      background: var(--success);
+      color: #071e0f;
+      border: none;
+      padding: 0.85rem;
+      border-radius: var(--radius);
+      font-size: 1rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 2rem 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 640px) {
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="promo-strip">
+    ✨ Nuevo Lote DANI SHOP • Apartado con 50% de adelanto • Plaza Venezuela (8 AM – 8 PM) ✨
+  </div>
+
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <img src="LOGO.jpg" alt="Logo DANI SHOP" />
+        <span>DANI SHOP</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#apartado">Apartado</a></li>
+        <li><a href="#ubicacion">Dónde Buscarme</a></li>
+      </ul>
+      <button class="cart-btn" id="openCartBtn" aria-label="Abrir carrito de compras">
+        🛒 Carrito <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Portada -->
+    <section class="hero">
+      <div class="hero-logo-box">
+        <img src="LOGO.jpg" alt="Logo DANI SHOP" />
+      </div>
+      <span class="hero-badge">DANI SHOP • Nuevo Lote de Fragancias</span>
+      <h1>Tu próxima firma aromática está en <span>DANI SHOP</span></h1>
+      <p>Precios fijos sin descuentos y reserva segura mediante <strong>50% de adelanto</strong>. Entregas en <strong>Plaza Venezuela</strong> y atención de <strong>8:00 AM a 8:00 PM</strong>.</p>
+      <div class="hero-actions">
+        <a href="#catalogo" class="btn-primary">Explorar Nuevo Catálogo</a>
+        <a href="#apartado" class="btn-secondary">Condiciones de Apartado</a>
+      </div>
+    </section>
+
+    <!-- Catálogo -->
+    <section id="catalogo">
+      <div class="section-header">
+        <h2>Perfumes del Nuevo Pedido</h2>
+        <p>Filtra por categoría o busca por nombre, marca, perfil olfativo o tendencia de uso</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="category-tabs" id="categoryTabs">
+          <button class="tab-btn active" data-filter="todos">Todos (21)</button>
+          <button class="tab-btn" data-filter="Dama">Dama</button>
+          <button class="tab-btn" data-filter="Caballero">Caballero</button>
+          <button class="tab-btn" data-filter="Unisex">Unisex</button>
+        </div>
+        <input type="search" id="searchInput" class="search-input" placeholder="Buscar perfume, marca, nota o uso..." />
+      </div>
+
+      <div class="catalog-grid" id="catalogGrid"></div>
+    </section>
+
+    <!-- Condiciones de Apartado -->
+    <section id="apartado">
+      <div class="section-header">
+        <h2>Política de Apartado y Entrega</h2>
+        <p>Para apartar tu fragancia se requiere el 50% de adelanto y el 50% restante al momento de la entrega</p>
+      </div>
+      <div class="promos-grid">
+        <article class="promo-card">
+          <h3>Apartado con 50% Adelanto</h3>
+          <p>Asegura tu perfume abonando el <strong>50% por adelantado</strong> y cancela el <strong>50% restante</strong> al recibir.</p>
+          <span class="promo-code">50% ADELANTO</span>
+        </article>
+        <article class="promo-card">
+          <h3>Precios Fijos</h3>
+          <p>Este lote maneja <strong>precio directo sin descuentos</strong> adicionales en catálogo.</p>
+          <span class="promo-code">PRECIO NETO</span>
+        </article>
+        <article class="promo-card">
+          <h3>Entrega en Caracas</h3>
+          <p>Coordina tu entrega en <strong>Plaza Venezuela</strong> de <strong>8:00 AM a 8:00 PM</strong> por WhatsApp.</p>
+          <span class="promo-code">0416-6197232</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Ubicación y Contacto -->
+    <section id="ubicacion">
+      <div class="section-header">
+        <h2>Contacto y Dónde Buscarme</h2>
+        <p>Punto de entrega en Caracas y atención directa</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <div class="contact-item">
+            <h3>📍 Punto de Entrega</h3>
+            <p>Plaza Venezuela, Caracas — Entregas acordadas en la zona.</p>
+          </div>
+          <div class="contact-item">
+            <h3>🕒 Horario de Atención</h3>
+            <p>8:00 AM – 8:00 PM</p>
+          </div>
+          <div class="contact-item">
+            <h3>📱 Contacto Directo</h3>
+            <p>WhatsApp: 0416-6197232</p>
+          </div>
+          <a href="https://wa.me/584166197232?text=Hola%20DANI%20SHOP,%20quiero%20consultar%20disponibilidad%20y%20apartar%20con%2050%25%20de%20adelanto." target="_blank" rel="noopener" class="btn-primary" style="display:inline-block; margin-top:0.5rem;">
+            Apartar por WhatsApp
+          </a>
+        </div>
+        <div class="map-placeholder">
+          <h3 style="color: var(--accent); margin-bottom: 0.5rem;">🗺️ Plaza Venezuela, Caracas</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">
+            Entregas en Plaza Venezuela de 8:00 AM a 8:00 PM previo acuerdo por WhatsApp.
+          </p>
+          <a href="https://maps.google.com/?q=Plaza+Venezuela+Caracas" target="_blank" rel="noopener" class="btn-secondary">Ver en Google Maps</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Carrito Lateral -->
+  <div class="cart-overlay" id="cartOverlay">
+    <div class="cart-drawer">
+      <div class="cart-header">
+        <h3>Tu Carrito • DANI SHOP</h3>
+        <button class="close-cart" id="closeCartBtn" aria-label="Cerrar carrito">&times;</button>
+      </div>
+
+      <div class="cart-items" id="cartItems">
+        <p style="color: var(--text-muted); text-align:center; margin-top:2rem;">Tu carrito está vacío.</p>
+      </div>
+
+      <div class="reserve-note">
+        <strong>Nota de apartado:</strong> Para apartar tu pedido se requiere el <strong>50% de adelanto</strong>. El 50% restante se paga al entregar en Plaza Venezuela.
+      </div>
+
+      <div class="cart-summary">
+        <div class="summary-row">
+          <span>Total del Pedido:</span>
+          <span id="totalText" class="summary-total" style="margin-top:0;">$0.00</span>
+        </div>
+        <div class="summary-row summary-deposit">
+          <span>Adelanto para Apartar (50%):</span>
+          <span id="depositText">$0.00</span>
+        </div>
+        <div class="summary-row" style="color: var(--text-muted);">
+          <span>Restante contra Entrega (50%):</span>
+          <span id="balanceText">$0.00</span>
+        </div>
+        <button class="whatsapp-checkout" id="checkoutBtn">Enviar Apartado por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 DANI SHOP • Plaza Venezuela, Caracas • WhatsApp: 0416-6197232</p>
+  </footer>
+
+  <script>
+    const WHATSAPP_NUMBER = "584166197232";
+
+    const perfumes = [
+      {
+        id: 1,
+        nombre: "Odyssey Revolution Ultra Edition 3.4 EDP",
+        marca: "Armaf",
+        categoria: "Unisex",
+        precio: 50.00,
+        etiqueta: "NUEVO",
+        descripcion: "Fragancia moderna con carácter intenso, equilibrada entre frescura vibrante y fondo cálido.",
+        perfilOlfativo: "Amaderado aromático especiado con acorde cálido envolvente.",
+        tendenciaUso: "Salidas nocturnas, eventos, reuniones y uso diario con presencia.",
+        imagen: "odyssey-revolution-ultra"
+      },
+      {
+        id: 2,
+        nombre: "Club de Nuit Fuego 3.4 EDP",
+        marca: "Armaf",
+        categoria: "Caballero",
+        precio: 70.00,
+        etiqueta: "FUEGO",
+        descripcion: "Edición intensa de la línea Club de Nuit con carácter cálido, especiado y de fuerte estela.",
+        perfilOlfativo: "Especiado amaderado cálido con notas intensas y profundas.",
+        tendenciaUso: "Noches, citas, salidas especiales y temporadas frescas.",
+        imagen: "club-de-nuit-fuego"
+      },
+      {
+        id: 3,
+        nombre: "Odyssey Mandarin Sky Elixir 3.4 EDP",
+        marca: "Armaf",
+        categoria: "Caballero",
+        precio: 55.00,
+        etiqueta: "ELIXIR",
+        descripcion: "Versión concentrada e intensa con apertura cítrica chispeante y fondo dulce ambarado.",
+        perfilOlfativo: "Cítrico dulce ambarado con mandarina, caramelo y haba tonka.",
+        tendenciaUso: "Noches, salidas casuales, fiestas y uso versátil.",
+        imagen: "odyssey-mandarin-sky-elixir"
+      },
+      {
+        id: 4,
+        nombre: "Odyssey Candee 3.4 EDP",
+        marca: "Armaf",
+        categoria: "Dama",
+        precio: 45.00,
+        etiqueta: "DAMA",
+        descripcion: "Fragancia femenina dulce, juvenil y envolvente con un acabado suave y halagador.",
+        perfilOlfativo: "Floral frutal gourmand con acordes dulces y cremosos.",
+        tendenciaUso: "Día a día, salidas casuales, citas y uso versátil.",
+        imagen: "odyssey-candee"
+      },
+      {
+        id: 5,
+        nombre: "9PM 3.4 EDP",
+        marca: "Afnan",
+        categoria: "Caballero",
+        precio: 50.00,
+        etiqueta: "TOP",
+        descripcion: "Clásico moderno dulce y especiado muy buscado por su proyección y fijación prolongada.",
+        perfilOlfativo: "Oriental vainilla especiado con manzana, canela y ámbar.",
+        tendenciaUso: "Salidas nocturnas, rumba, citas y climas frescos.",
+        imagen: "afnan-9pm"
+      },
+      {
+        id: 6,
+        nombre: "Asad Elixir 3.4 EDP",
+        marca: "Lattafa",
+        categoria: "Caballero",
+        precio: 50.00,
+        etiqueta: "NUEVO",
+        descripcion: "Variante intensa y especiada con carácter robusto y cálido, ideal para destacar.",
+        perfilOlfativo: "Oriental especiado amaderado con notas cálidas y resinosas.",
+        tendenciaUso: "Noches, eventos, reuniones y uso diario con carácter.",
+        imagen: "asad-elixir"
+      },
+      {
+        id: 7,
+        nombre: "Maahir Black Edition 3.4 EDP",
+        marca: "Lattafa",
+        categoria: "Unisex",
+        precio: 45.00,
+        etiqueta: "INTENSO",
+        descripcion: "Fragancia oscura, ahumada y especiada de carácter fuerte y personalidad marcada.",
+        perfilOlfativo: "Amaderado ahumado especiado con incienso, cuero y resinas.",
+        tendenciaUso: "Noches, eventos especiales y climas frescos.",
+        imagen: "maahir-black"
+      },
+      {
+        id: 8,
+        nombre: "Ejaazi 3.4 EDP",
+        marca: "Lattafa",
+        categoria: "Unisex",
+        precio: 45.00,
+        etiqueta: "UNISEX",
+        descripcion: "Aroma versátil y equilibrado, fácil de llevar en el día a día con toque especiado y amaderado.",
+        perfilOlfativo: "Cítrico amaderado especiado con fondo almizclado.",
+        tendenciaUso: "Diario, trabajo, salidas casuales y todo el año.",
+        imagen: "ejaazi"
+      },
+      {
+        id: 9,
+        nombre: "Club de Nuit Urban Man 3.6 EDP",
+        marca: "Armaf",
+        categoria: "Caballero",
+        precio: 45.00,
+        etiqueta: "CABALLERO",
+        descripcion: "Fragancia masculina fresca y moderna, ideal para el ritmo diario sin perder elegancia.",
+        perfilOlfativo: "Cítrico aromático amaderado con matices frescos y limpios.",
+        tendenciaUso: "Jornada diaria, oficina, salidas de día y clima cálido.",
+        imagen: "club-de-nuit-urban-man"
+      },
+      {
+        id: 10,
+        nombre: "Mast Perfume Rome Extradose Pour Homme 3.4 EDP",
+        marca: "Bharara",
+        categoria: "Caballero",
+        precio: 55.00,
+        etiqueta: "EXTRA DOSE",
+        descripcion: "Fragancia masculina de alta concentración e impacto, diseñada para dejar huella.",
+        perfilOlfativo: "Aromático amaderado especiado con salida vibrante y fondo intenso.",
+        tendenciaUso: "Noches, eventos, citas y ocasiones donde buscas destacar.",
+        imagen: "bharara-rome-extradose"
+      },
+      {
+        id: 11,
+        nombre: "L'Aventure Fraiche Extrait de Parfum 3.4",
+        marca: "Al Haramain",
+        categoria: "Caballero",
+        precio: 55.00,
+        etiqueta: "EXTRAIT",
+        descripcion: "Extrait de Parfum fresco, limpio y refinado con excelente rendimiento en piel.",
+        perfilOlfativo: "Cítrico aromático verde amaderado con sensación refrescante.",
+        tendenciaUso: "Día a día, oficina, salidas casuales y clima cálido.",
+        imagen: "laventure-fraiche"
+      },
+      {
+        id: 12,
+        nombre: "Odyssey Pink Pop 3.4 EDP",
+        marca: "Armaf",
+        categoria: "Dama",
+        precio: 50.00,
+        etiqueta: "DAMA",
+        descripcion: "Fragancia femenina alegre, dulce y moderna con carácter atractivo y luminoso.",
+        perfilOlfativo: "Floral frutal dulce con matices cremosos y chispeantes.",
+        tendenciaUso: "Salidas casuales, tardes, citas y uso diario.",
+        imagen: "odyssey-pink-pop"
+      },
+      {
+        id: 13,
+        nombre: "Stallion Set Donna Intense 2 Piezas (100ml + Travel 20ml)",
+        marca: "Emper",
+        categoria: "Dama",
+        precio: 50.00,
+        etiqueta: "SET 2 PZAS",
+        descripcion: "Estuche femenino con botella de 100ml y travel spray de 20ml para llevar en cartera.",
+        perfilOlfativo: "Floral oriental cálido con matices dulces y elegantes.",
+        tendenciaUso: "Regalo, viajes, uso diario y salidas especiales.",
+        imagen: "stallion-donna-intense-set"
+      },
+      {
+        id: 14,
+        nombre: "Odyssey Nexus Aqva 3.4 oz For Men",
+        marca: "Armaf",
+        categoria: "Caballero",
+        precio: 70.00,
+        etiqueta: "AQVA",
+        descripcion: "Fragancia masculina fresca y acuática con cuerpo amaderado y acabado sofisticado.",
+        perfilOlfativo: "Acuático aromático amaderado con frescura marina y especias suaves.",
+        tendenciaUso: "Día a día, playa, oficina y climas cálidos de Caracas.",
+        imagen: "odyssey-nexus-aqva"
+      },
+      {
+        id: 15,
+        nombre: "L'Aventure Blanche 3.4 EDP",
+        marca: "Al Haramain",
+        categoria: "Dama",
+        precio: 55.00,
+        etiqueta: "DAMA",
+        descripcion: "Fragancia femenina limpia, elegante y luminosa con un estilo pulcro y distinguido.",
+        perfilOlfativo: "Floral cítrico almizclado con matices suaves y refinados.",
+        tendenciaUso: "Oficina, diario, eventos de día y uso versátil.",
+        imagen: "laventure-blanche"
+      },
+      {
+        id: 16,
+        nombre: "Asad 3.4 EDP",
+        marca: "Lattafa",
+        categoria: "Caballero",
+        precio: 45.00,
+        etiqueta: "CLÁSICO",
+        descripcion: "Fragancia masculina especiada y ambarada con carácter cálido y buena presencia.",
+        perfilOlfativo: "Oriental especiado con pimienta negra, vainilla, ámbar y maderas.",
+        tendenciaUso: "Tardes, noches, salidas casuales y temporadas frescas.",
+        imagen: "lattafa-asad"
+      },
+      {
+        id: 17,
+        nombre: "Jasper Rouge EDP 100ml",
+        marca: "Jasper",
+        categoria: "Unisex",
+        precio: 50.00,
+        etiqueta: null,
+        descripcion: "Fragancia intensa y sofisticada con un carácter vibrante, envolvente y con presencia marcada.",
+        perfilOlfativo: "Amaderado especiado con matices cálidos y resinosos.",
+        tendenciaUso: "Noches, salidas especiales, eventos y climas frescos o templados.",
+        imagen: "jasper-rouge"
+      },
+      {
+        id: 18,
+        nombre: "Artisan Ethnique EDP 100ml",
+        marca: "Lattafa Pride",
+        categoria: "Unisex",
+        precio: 50.00,
+        etiqueta: "PRIDE",
+        descripcion: "Creación de carácter artesanal y personalidad marcada, ideal para quienes buscan salirse de lo convencional.",
+        perfilOlfativo: "Oriental especiado amaderado con profundidad cálida.",
+        tendenciaUso: "Ocasiones especiales, cenas, reuniones nocturnas y uso versátil.",
+        imagen: "artisan-ethnique"
+      },
+      {
+        id: 19,
+        nombre: "Ramz Lattafa Eau de Parfum",
+        marca: "Lattafa",
+        categoria: "Unisex",
+        precio: 50.00,
+        etiqueta: null,
+        descripcion: "Fragancia con carácter atractivo y presencia moderna, fácil de llevar y con buena estela.",
+        perfilOlfativo: "Dulce especiado ambarado con toque envolvente.",
+        tendenciaUso: "Salida nocturna, encuentros casuales, fiestas y temporada fresca.",
+        imagen: "ramz-lattafa"
+      },
+      {
+        id: 20,
+        nombre: "Velvet Rose",
+        marca: "Lattafa",
+        categoria: "Dama",
+        precio: 50.00,
+        etiqueta: null,
+        descripcion: "Fragancia aterciopelada y elegante centrada en la rosa con un acabado suave y femenino.",
+        perfilOlfativo: "Floral empolvado / rosa aterciopelada con matices cálidos.",
+        tendenciaUso: "Tardes, eventos sociales, reuniones y uso diario con estilo clásico.",
+        imagen: "velvet-rose"
+      },
+      {
+        id: 21,
+        nombre: "Le Parfait Pour Homme EDP 100ml",
+        marca: "Armaf",
+        categoria: "Caballero",
+        precio: 50.00,
+        etiqueta: null,
+        descripcion: "Fragancia masculina limpia, pulida y elegante, pensada para proyectar seguridad sin saturar.",
+        perfilOlfativo: "Cítrico aromático amaderado con matices frescos y refinados.",
+        tendenciaUso: "Oficina, jornada diaria, reuniones formales o casuales y todo el año.",
+        imagen: "le-parfait-pour-homme"
+      }
+    ];
+
+    let carrito = [];
+    let filtroActual = "todos";
+    let textoBusqueda = "";
+
+    const catalogGrid = document.getElementById("catalogGrid");
+
+    function probarExtension(imgEl) {
+      const base = imgEl.dataset.base;
+      const intento = parseInt(imgEl.dataset.intento || "0", 10);
+      const alternativas = [
+        base + ".jpeg",
+        base + ".jpg",
+        base + ".jpg.jpeg",
+        base + ".png"
+      ];
+      if (intento < alternativas.length) {
+        imgEl.dataset.intento = intento + 1;
+        imgEl.src = alternativas[intento];
+      } else {
+        imgEl.onerror = null;
+      }
+    }
+
+    function renderCatalogo() {
+      const filtrados = perfumes.filter(p => {
+        const coincideCategoria = filtroActual === "todos" || p.categoria === filtroActual;
+        const q = textoBusqueda.toLowerCase();
+        const coincideTexto =
+          p.nombre.toLowerCase().includes(q) ||
+          p.marca.toLowerCase().includes(q) ||
+          p.descripcion.toLowerCase().includes(q) ||
+          p.perfilOlfativo.toLowerCase().includes(q) ||
+          p.tendenciaUso.toLowerCase().includes(q);
+        return coincideCategoria && coincideTexto;
+      });
+
+      if (filtrados.length === 0) {
+        catalogGrid.innerHTML = `<p style="color:var(--text-muted); grid-column:1/-1; text-align:center;">No se encontraron perfumes con ese criterio.</p>`;
+        return;
+      }
+
+      catalogGrid.innerHTML = filtrados.map(p => {
+        const basePath = p.imagen.replace(/\.[^/.]+$/, "");
+        const adelantoUnidad = (p.precio * 0.5).toFixed(2);
+        return `
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <span class="tag-gender">${p.categoria}</span>
+            ${p.etiqueta ? `<span class="tag-badge">${p.etiqueta}</span>` : ""}
+            <img src="${p.imagen}" data-base="${basePath}" onerror="probarExtension(this)" alt="${p.nombre} - ${p.marca}" loading="lazy" />
+          </div>
+          <div class="product-body">
+            <span class="product-brand">${p.marca}</span>
+            <h3 class="product-title">${p.nombre}</h3>
+            <p class="product-desc">${p.descripcion}</p>
+            <div class="product-meta">
+              <div><strong>Perfil olfativo:</strong> ${p.perfilOlfativo}</div>
+              <div><strong>Tendencia de uso:</strong> ${p.tendenciaUso}</div>
+            </div>
+            <div class="product-footer">
+              <div class="price-box">
+                <span class="current-price">$${p.precio.toFixed(2)}</span>
+                <span class="reserve-hint">Aparta con $${adelantoUnidad} (50%)</span>
+              </div>
+              <button class="add-btn" onclick="agregarAlCarrito(${p.id})">+ Agregar</button>
+            </div>
+          </div>
+        </article>
+      `;
+      }).join("");
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        filtroActual = btn.dataset.filter;
+        renderCatalogo();
+      });
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      textoBusqueda = e.target.value;
+      renderCatalogo();
+    });
+
+    function agregarAlCarrito(id) {
+      const itemExistente = carrito.find(item => item.id === id);
+      if (itemExistente) {
+        itemExistente.cantidad++;
+      } else {
+        const prod = perfumes.find(p => p.id === id);
+        carrito.push({ ...prod, cantidad: 1 });
+      }
+      actualizarCarritoUI();
+      abrirCarrito();
+    }
+
+    function cambiarCantidad(id, delta) {
+      const item = carrito.find(i => i.id === id);
+      if (!item) return;
+      item.cantidad += delta;
+      if (item.cantidad <= 0) {
+        carrito = carrito.filter(i => i.id !== id);
+      }
+      actualizarCarritoUI();
+    }
+
+    function actualizarCarritoUI() {
+      const totalUnidades = carrito.reduce((acc, item) => acc + item.cantidad, 0);
+      document.getElementById("cartCount").textContent = totalUnidades;
+
+      const cartItemsEl = document.getElementById("cartItems");
+      if (carrito.length === 0) {
+        cartItemsEl.innerHTML = `<p style="color: var(--text-muted); text-align:center; margin-top:2rem;">Tu carrito está vacío.</p>`;
+      } else {
+        cartItemsEl.innerHTML = carrito.map(item => `
+          <div class="cart-item">
+            <div class="cart-item-info">
+              <h4>${item.nombre}</h4>
+              <span>$${(item.precio * item.cantidad).toFixed(2)} ($${item.precio.toFixed(2)} c/u)</span>
+            </div>
+            <div class="qty-controls">
+              <button class="qty-btn" onclick="cambiarCantidad(${item.id}, -1)">-</button>
+              <span>${item.cantidad}</span>
+              <button class="qty-btn" onclick="cambiarCantidad(${item.id}, 1)">+</button>
+            </div>
+          </div>
+        `).join("");
+      }
+
+      const total = carrito.reduce((acc, item) => acc + item.precio * item.cantidad, 0);
+      const adelanto = total * 0.5;
+      const restante = total - adelanto;
+
+      document.getElementById("totalText").textContent = `$${total.toFixed(2)}`;
+      document.getElementById("depositText").textContent = `$${adelanto.toFixed(2)}`;
+      document.getElementById("balanceText").textContent = `$${restante.toFixed(2)}`;
+    }
+
+    const cartOverlay = document.getElementById("cartOverlay");
+    function abrirCarrito() { cartOverlay.classList.add("open"); }
+    function cerrarCarrito() { cartOverlay.classList.remove("open"); }
+
+    document.getElementById("openCartBtn").addEventListener("click", abrirCarrito);
+    document.getElementById("closeCartBtn").addEventListener("click", cerrarCarrito);
+    cartOverlay.addEventListener("click", (e) => {
+      if (e.target === cartOverlay) cerrarCarrito();
+    });
+
+    document.getElementById("checkoutBtn").addEventListener("click", () => {
+      if (carrito.length === 0) {
+        alert("Agrega al menos un perfume al carrito antes de enviar el apartado.");
+        return;
+      }
+      const total = carrito.reduce((acc, item) => acc + item.precio * item.cantidad, 0);
+      const adelanto = total * 0.5;
+      const restante = total - adelanto;
+
+      let mensaje = "Hola DANI SHOP, quiero apartar este pedido con el 50% de adelanto:%0A%0A";
+      carrito.forEach(item => {
+        mensaje += `• ${item.cantidad}x ${item.nombre} (${item.marca}) - $${(item.precio * item.cantidad).toFixed(2)}%0A`;
+      });
+      mensaje += `%0A*Total del pedido: $${total.toFixed(2)}*`;
+      mensaje += `%0A*Adelanto para apartar (50%): $${adelanto.toFixed(2)}*`;
+      mensaje += `%0ARestante contra entrega (50%): $${restante.toFixed(2)}`;
+      mensaje += `%0AEntrega: Plaza Venezuela (8 AM - 8 PM)`;
+
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${mensaje}`, "_blank");
+    });
+
+    renderCatalogo();
+  </script>
+</body>
+</html>
