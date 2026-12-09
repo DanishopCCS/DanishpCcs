@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DANI SHOP | Nuevo Catálogo de Perfumes</title>
+  <title>DANI SHOP | Catálogo de Perfumes</title>
   <style>
     :root {
       --bg-main: #0e0e10;
@@ -664,7 +664,7 @@
 <body>
 
   <div class="promo-strip">
-    ✨ Nuevo Lote DANI SHOP • Apartado con 50% de adelanto • Plaza Venezuela (8 AM – 8 PM) ✨
+    ✨ DANI SHOP • Apartado con 50% de adelanto • Plaza Venezuela (8 AM – 8 PM) ✨
   </div>
 
   <header>
@@ -690,11 +690,11 @@
       <div class="hero-logo-box">
         <img src="LOGO.jpg" alt="Logo DANI SHOP" />
       </div>
-      <span class="hero-badge">DANI SHOP • Nuevo Lote de Fragancias</span>
+      <span class="hero-badge">DANI SHOP • Catálogo Oficial</span>
       <h1>Tu próxima firma aromática está en <span>DANI SHOP</span></h1>
       <p>Precios fijos sin descuentos y reserva segura mediante <strong>50% de adelanto</strong>. Entregas en <strong>Plaza Venezuela</strong> y atención de <strong>8:00 AM a 8:00 PM</strong>.</p>
       <div class="hero-actions">
-        <a href="#catalogo" class="btn-primary">Explorar Nuevo Catálogo</a>
+        <a href="#catalogo" class="btn-primary">Explorar Catálogo</a>
         <a href="#apartado" class="btn-secondary">Condiciones de Apartado</a>
       </div>
     </section>
@@ -702,13 +702,13 @@
     <!-- Catálogo -->
     <section id="catalogo">
       <div class="section-header">
-        <h2>Perfumes del Nuevo Pedido</h2>
+        <h2>Catálogo de Perfumes</h2>
         <p>Filtra por categoría o busca por nombre, marca, perfil olfativo o tendencia de uso</p>
       </div>
 
       <div class="filter-bar">
         <div class="category-tabs" id="categoryTabs">
-          <button class="tab-btn active" data-filter="todos">Todos (21)</button>
+          <button class="tab-btn active" data-filter="todos">Todos (27)</button>
           <button class="tab-btn" data-filter="Dama">Dama</button>
           <button class="tab-btn" data-filter="Caballero">Caballero</button>
           <button class="tab-btn" data-filter="Unisex">Unisex</button>
@@ -733,7 +733,7 @@
         </article>
         <article class="promo-card">
           <h3>Precios Fijos</h3>
-          <p>Este lote maneja <strong>precio directo sin descuentos</strong> adicionales en catálogo.</p>
+          <p>Manejamos <strong>precio directo sin descuentos</strong> adicionales en catálogo.</p>
           <span class="promo-code">PRECIO NETO</span>
         </article>
         <article class="promo-card">
@@ -823,18 +823,6 @@
     const perfumes = [
       {
         id: 1,
-        nombre: "Odyssey Revolution Ultra Edition 3.4 EDP",
-        marca: "Armaf",
-        categoria: "Unisex",
-        precio: 50.00,
-        etiqueta: "NUEVO",
-        descripcion: "Fragancia moderna con carácter intenso, equilibrada entre frescura vibrante y fondo cálido.",
-        perfilOlfativo: "Amaderado aromático especiado con acorde cálido envolvente.",
-        tendenciaUso: "Salidas nocturnas, eventos, reuniones y uso diario con presencia.",
-        imagen: "odyssey-revolution-ultra"
-      },
-      {
-        id: 2,
         nombre: "Club de Nuit Fuego 3.4 EDP",
         marca: "Armaf",
         categoria: "Caballero",
@@ -846,11 +834,11 @@
         imagen: "club-de-nuit-fuego"
       },
       {
-        id: 3,
+        id: 2,
         nombre: "Odyssey Mandarin Sky Elixir 3.4 EDP",
         marca: "Armaf",
         categoria: "Caballero",
-        precio: 55.00,
+        precio: 60.00,
         etiqueta: "ELIXIR",
         descripcion: "Versión concentrada e intensa con apertura cítrica chispeante y fondo dulce ambarado.",
         perfilOlfativo: "Cítrico dulce ambarado con mandarina, caramelo y haba tonka.",
@@ -858,19 +846,19 @@
         imagen: "odyssey-mandarin-sky-elixir"
       },
       {
-        id: 4,
-        nombre: "Odyssey Candee 3.4 EDP",
+        id: 3,
+        nombre: "Odyssey Mandarin Sky 3.4 EDP",
         marca: "Armaf",
-        categoria: "Dama",
-        precio: 45.00,
-        etiqueta: "DAMA",
-        descripcion: "Fragancia femenina dulce, juvenil y envolvente con un acabado suave y halagador.",
-        perfilOlfativo: "Floral frutal gourmand con acordes dulces y cremosos.",
-        tendenciaUso: "Día a día, salidas casuales, citas y uso versátil.",
-        imagen: "odyssey-candee"
+        categoria: "Caballero",
+        precio: 50.00,
+        etiqueta: "CLÁSICO",
+        descripcion: "Fragancia masculina dulce y vibrante con salida de mandarina y fondo cálido envolvente.",
+        perfilOlfativo: "Cítrico aromático dulce con mandarina, caramelo, tonka y vetiver.",
+        tendenciaUso: "Salidas nocturnas, tardes, citas y uso diario versátil.",
+        imagen: "odyssey-mandarin-sky"
       },
       {
-        id: 5,
+        id: 4,
         nombre: "9PM 3.4 EDP",
         marca: "Afnan",
         categoria: "Caballero",
@@ -882,7 +870,7 @@
         imagen: "afnan-9pm"
       },
       {
-        id: 6,
+        id: 5,
         nombre: "Asad Elixir 3.4 EDP",
         marca: "Lattafa",
         categoria: "Caballero",
@@ -894,35 +882,23 @@
         imagen: "asad-elixir"
       },
       {
+        id: 6,
+        nombre: "Club de Nuit Urban Man Elixir 3.6 EDP",
+        marca: "Armaf",
+        categoria: "Caballero",
+        precio: 60.00,
+        etiqueta: "ELIXIR",
+        descripcion: "Aroma masculino potente, versátil y moderno con excelente proyección y duración.",
+        perfilOlfativo: "Cítrico especiado ambarado con bergamota, pimienta rosa y ambroxan.",
+        tendenciaUso: "Oficina, salidas de día y noche, eventos y uso diario.",
+        imagen: "club-de-nuit-urban-man-elixir"
+      },
+      {
         id: 7,
-        nombre: "Maahir Black Edition 3.4 EDP",
-        marca: "Lattafa",
-        categoria: "Unisex",
-        precio: 45.00,
-        etiqueta: "INTENSO",
-        descripcion: "Fragancia oscura, ahumada y especiada de carácter fuerte y personalidad marcada.",
-        perfilOlfativo: "Amaderado ahumado especiado con incienso, cuero y resinas.",
-        tendenciaUso: "Noches, eventos especiales y climas frescos.",
-        imagen: "maahir-black"
-      },
-      {
-        id: 8,
-        nombre: "Ejaazi 3.4 EDP",
-        marca: "Lattafa",
-        categoria: "Unisex",
-        precio: 45.00,
-        etiqueta: "UNISEX",
-        descripcion: "Aroma versátil y equilibrado, fácil de llevar en el día a día con toque especiado y amaderado.",
-        perfilOlfativo: "Cítrico amaderado especiado con fondo almizclado.",
-        tendenciaUso: "Diario, trabajo, salidas casuales y todo el año.",
-        imagen: "ejaazi"
-      },
-      {
-        id: 9,
         nombre: "Club de Nuit Urban Man 3.6 EDP",
         marca: "Armaf",
         categoria: "Caballero",
-        precio: 45.00,
+        precio: 50.00,
         etiqueta: "CABALLERO",
         descripcion: "Fragancia masculina fresca y moderna, ideal para el ritmo diario sin perder elegancia.",
         perfilOlfativo: "Cítrico aromático amaderado con matices frescos y limpios.",
@@ -930,11 +906,11 @@
         imagen: "club-de-nuit-urban-man"
       },
       {
-        id: 10,
+        id: 8,
         nombre: "Mast Perfume Rome Extradose Pour Homme 3.4 EDP",
         marca: "Bharara",
         categoria: "Caballero",
-        precio: 55.00,
+        precio: 50.00,
         etiqueta: "EXTRA DOSE",
         descripcion: "Fragancia masculina de alta concentración e impacto, diseñada para dejar huella.",
         perfilOlfativo: "Aromático amaderado especiado con salida vibrante y fondo intenso.",
@@ -942,11 +918,11 @@
         imagen: "bharara-rome-extradose"
       },
       {
-        id: 11,
+        id: 9,
         nombre: "L'Aventure Fraiche Extrait de Parfum 3.4",
         marca: "Al Haramain",
         categoria: "Caballero",
-        precio: 55.00,
+        precio: 50.00,
         etiqueta: "EXTRAIT",
         descripcion: "Extrait de Parfum fresco, limpio y refinado con excelente rendimiento en piel.",
         perfilOlfativo: "Cítrico aromático verde amaderado con sensación refrescante.",
@@ -954,11 +930,83 @@
         imagen: "laventure-fraiche"
       },
       {
-        id: 12,
-        nombre: "Odyssey Pink Pop 3.4 EDP",
+        id: 10,
+        nombre: "Nitro Pour Homme Red Intensely 3.4 EDP",
+        marca: "Dumont",
+        categoria: "Caballero",
+        precio: 60.00,
+        etiqueta: "INTENSO",
+        descripcion: "Fragancia masculina potente, frutal y especiada con carácter moderno y alta duración.",
+        perfilOlfativo: "Frutal amaderado especiado con acordes dulces y cálidos.",
+        tendenciaUso: "Salidas nocturnas, eventos, reuniones y climas frescos.",
+        imagen: "nitro-red-intensely"
+      },
+      {
+        id: 11,
+        nombre: "Odyssey Candee 3.4 EDP",
         marca: "Armaf",
         categoria: "Dama",
         precio: 50.00,
+        etiqueta: "DAMA",
+        descripcion: "Fragancia femenina dulce, juvenil y envolvente con un acabado suave y halagador.",
+        perfilOlfativo: "Floral frutal gourmand con acordes dulces y cremosos.",
+        tendenciaUso: "Día a día, salidas casuales, citas y uso versátil.",
+        imagen: "odyssey-candee"
+      },
+      {
+        id: 12,
+        nombre: "Club de Nuit Woman 3.6 EDP",
+        marca: "Armaf",
+        categoria: "Dama",
+        precio: 60.00,
+        etiqueta: "DAMA",
+        descripcion: "Fragancia femenina elegante, floral y frutal con una estela refinada y duradera.",
+        perfilOlfativo: "Chipre floral frutal con rosa, jazmín, pachulí y almizcle.",
+        tendenciaUso: "Oficina, eventos, salidas de día y noche.",
+        imagen: "club-de-nuit-woman"
+      },
+      {
+        id: 13,
+        nombre: "Club de Nuit Maleka 3.4 EDP",
+        marca: "Armaf",
+        categoria: "Dama",
+        precio: 60.00,
+        etiqueta: "DAMA",
+        descripcion: "Propuesta femenina con presencia distinguida, equilibrando frescura y calidez.",
+        perfilOlfativo: "Floral afrutado amaderado con base suave y envolvente.",
+        tendenciaUso: "Tardes, reuniones, cenas y ocasiones especiales.",
+        imagen: "club-de-nuit-maleka"
+      },
+      {
+        id: 14,
+        nombre: "La Furia by Stallion 53 (3.4oz + 0.68oz)",
+        marca: "Emper",
+        categoria: "Dama",
+        precio: 50.00,
+        etiqueta: "SET +20ML",
+        descripcion: "Fragancia femenina audaz y seductora acompañada de travel spray de 0.68oz.",
+        perfilOlfativo: "Floral oriental cálido con matices dulces y envolventes.",
+        tendenciaUso: "Noches, citas, salidas especiales y viajes.",
+        imagen: "la-furia-stallion-53"
+      },
+      {
+        id: 15,
+        nombre: "L'Aventure Ciel Extrait de Parfum 3.4",
+        marca: "Al Haramain",
+        categoria: "Dama",
+        precio: 60.00,
+        etiqueta: "EXTRAIT",
+        descripcion: "Extrait de Parfum femenino luminoso, fresco y elegante con estela sofisticada.",
+        perfilOlfativo: "Floral cítrico almizclado con matices frescos y limpios.",
+        tendenciaUso: "Diario, oficina, eventos de día y clima cálido.",
+        imagen: "laventure-ciel"
+      },
+      {
+        id: 16,
+        nombre: "Odyssey Pink Pop 3.4 EDP",
+        marca: "Armaf",
+        categoria: "Dama",
+        precio: 60.00,
         etiqueta: "DAMA",
         descripcion: "Fragancia femenina alegre, dulce y moderna con carácter atractivo y luminoso.",
         perfilOlfativo: "Floral frutal dulce con matices cremosos y chispeantes.",
@@ -966,55 +1014,79 @@
         imagen: "odyssey-pink-pop"
       },
       {
-        id: 13,
-        nombre: "Stallion Set Donna Intense 2 Piezas (100ml + Travel 20ml)",
-        marca: "Emper",
-        categoria: "Dama",
-        precio: 50.00,
-        etiqueta: "SET 2 PZAS",
-        descripcion: "Estuche femenino con botella de 100ml y travel spray de 20ml para llevar en cartera.",
-        perfilOlfativo: "Floral oriental cálido con matices dulces y elegantes.",
-        tendenciaUso: "Regalo, viajes, uso diario y salidas especiales.",
-        imagen: "stallion-donna-intense-set"
-      },
-      {
-        id: 14,
-        nombre: "Odyssey Nexus Aqva 3.4 oz For Men",
-        marca: "Armaf",
-        categoria: "Caballero",
-        precio: 70.00,
-        etiqueta: "AQVA",
-        descripcion: "Fragancia masculina fresca y acuática con cuerpo amaderado y acabado sofisticado.",
-        perfilOlfativo: "Acuático aromático amaderado con frescura marina y especias suaves.",
-        tendenciaUso: "Día a día, playa, oficina y climas cálidos de Caracas.",
-        imagen: "odyssey-nexus-aqva"
-      },
-      {
-        id: 15,
-        nombre: "L'Aventure Blanche 3.4 EDP",
-        marca: "Al Haramain",
-        categoria: "Dama",
-        precio: 55.00,
-        etiqueta: "DAMA",
-        descripcion: "Fragancia femenina limpia, elegante y luminosa con un estilo pulcro y distinguido.",
-        perfilOlfativo: "Floral cítrico almizclado con matices suaves y refinados.",
-        tendenciaUso: "Oficina, diario, eventos de día y uso versátil.",
-        imagen: "laventure-blanche"
-      },
-      {
-        id: 16,
-        nombre: "Asad 3.4 EDP",
-        marca: "Lattafa",
-        categoria: "Caballero",
-        precio: 45.00,
-        etiqueta: "CLÁSICO",
-        descripcion: "Fragancia masculina especiada y ambarada con carácter cálido y buena presencia.",
-        perfilOlfativo: "Oriental especiado con pimienta negra, vainilla, ámbar y maderas.",
-        tendenciaUso: "Tardes, noches, salidas casuales y temporadas frescas.",
-        imagen: "lattafa-asad"
-      },
-      {
         id: 17,
+        nombre: "Mast Perfume Rome La Bomba 3.4 EDP",
+        marca: "Bharara",
+        categoria: "Dama",
+        precio: 60.00,
+        etiqueta: "LA BOMBA",
+        descripcion: "Fragancia femenina llamativa, envolvente y de gran presencia, pensada para destacar.",
+        perfilOlfativo: "Floral dulce oriental con fondo cálido y seductor.",
+        tendenciaUso: "Noches, fiestas, eventos especiales y citas.",
+        imagen: "bharara-rome-la-bomba"
+      },
+      {
+        id: 18,
+        nombre: "Odyssey Revolution Ultra Edition 3.4 EDP",
+        marca: "Armaf",
+        categoria: "Unisex",
+        precio: 60.00,
+        etiqueta: "NUEVO",
+        descripcion: "Fragancia moderna con carácter intenso, equilibrada entre frescura vibrante y fondo cálido.",
+        perfilOlfativo: "Amaderado aromático especiado con acorde cálido envolvente.",
+        tendenciaUso: "Salidas nocturnas, eventos, reuniones y uso diario con presencia.",
+        imagen: "odyssey-revolution-ultra"
+      },
+      {
+        id: 19,
+        nombre: "Dunescape 3.4oz EDP",
+        marca: "Armaf",
+        categoria: "Unisex",
+        precio: 60.00,
+        etiqueta: "NUEVO",
+        descripcion: "Aroma sofisticado con aire cálido y aventurero, pensado para destacar con elegancia.",
+        perfilOlfativo: "Amaderado especiado con matices secos, ámbar y resinas suaves.",
+        tendenciaUso: "Tardes, noches, ocasiones especiales y climas templados.",
+        imagen: "dunescape"
+      },
+      {
+        id: 20,
+        nombre: "Maahir Black 3.4 EDP",
+        marca: "Lattafa",
+        categoria: "Unisex",
+        precio: 50.00,
+        etiqueta: "INTENSO",
+        descripcion: "Fragancia oscura, ahumada y especiada de carácter fuerte y personalidad marcada.",
+        perfilOlfativo: "Amaderado ahumado especiado con incienso, cuero y resinas.",
+        tendenciaUso: "Noches, eventos especiales y climas frescos.",
+        imagen: "maahir-black"
+      },
+      {
+        id: 21,
+        nombre: "Ejaazi 3.4 EDP",
+        marca: "Lattafa",
+        categoria: "Unisex",
+        precio: 50.00,
+        etiqueta: "UNISEX",
+        descripcion: "Aroma versátil y equilibrado, fácil de llevar en el día a día con toque especiado y amaderado.",
+        perfilOlfativo: "Cítrico amaderado especiado con fondo almizclado.",
+        tendenciaUso: "Diario, trabajo, salidas casuales y todo el año.",
+        imagen: "ejaazi"
+      },
+      {
+        id: 22,
+        nombre: "Green Sublime by Stallion 53 (3.4oz + 0.68oz)",
+        marca: "Emper",
+        categoria: "Unisex",
+        precio: 50.00,
+        etiqueta: "SET +20ML",
+        descripcion: "Aroma fresco, herbal y elegante que incluye frasco de 3.4oz más travel spray de 0.68oz.",
+        perfilOlfativo: "Aromático verde amaderado con notas frescas y sofisticadas.",
+        tendenciaUso: "Uso diario, oficina, salidas de día y clima cálido.",
+        imagen: "green-sublime-stallion-53"
+      },
+      {
+        id: 23,
         nombre: "Jasper Rouge EDP 100ml",
         marca: "Jasper",
         categoria: "Unisex",
@@ -1026,7 +1098,7 @@
         imagen: "jasper-rouge"
       },
       {
-        id: 18,
+        id: 24,
         nombre: "Artisan Ethnique EDP 100ml",
         marca: "Lattafa Pride",
         categoria: "Unisex",
@@ -1038,7 +1110,7 @@
         imagen: "artisan-ethnique"
       },
       {
-        id: 19,
+        id: 25,
         nombre: "Ramz Lattafa Eau de Parfum",
         marca: "Lattafa",
         categoria: "Unisex",
@@ -1050,7 +1122,7 @@
         imagen: "ramz-lattafa"
       },
       {
-        id: 20,
+        id: 26,
         nombre: "Velvet Rose",
         marca: "Lattafa",
         categoria: "Dama",
@@ -1062,7 +1134,7 @@
         imagen: "velvet-rose"
       },
       {
-        id: 21,
+        id: 27,
         nombre: "Le Parfait Pour Homme EDP 100ml",
         marca: "Armaf",
         categoria: "Caballero",
